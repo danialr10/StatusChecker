@@ -28,6 +28,9 @@ switch(code.toUpperCase())
         default:
          System.out.println("NOT VALID CODE");
         break;
+        case "FOUR":
+        System.out.println("COMPLETED");
+        break;
         }
 }
  
